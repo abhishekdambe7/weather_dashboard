@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f5f7fc;
+  color: #16233f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 82% 2%, rgba(216, 222, 255, 0.58), transparent 34rem),
+    #f5f7fc;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(88, 103, 232, 0.18);
+}
+
+.weather-art {
+  filter: drop-shadow(0 14px 20px rgba(97, 104, 189, 0.14));
+}
+
+.skeleton {
+  animation: shimmer 1.5s ease-in-out infinite;
+  background: linear-gradient(90deg, #edf0f7 25%, #f7f8fb 50%, #edf0f7 75%);
+  background-size: 200% 100%;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
